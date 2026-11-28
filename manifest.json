@@ -3,8 +3,8 @@
     "loading_order": 1000,
     "requires": [],
     "optional": [],
-    "js": "index.js?ver=1.4.5",
+    "js": "index.js?ver=1.4.7",
     "author": "niyah_jz",
-    "version": "1.4.5",
+    "version": "1.4.7",
     "homePage": "https://github.com/Niyah-jz/SillyTavern-WorldbookEnhance"
 }

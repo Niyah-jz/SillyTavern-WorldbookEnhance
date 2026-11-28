@@ -3866,12 +3866,12 @@ li.completion_prompt_manager_prompt .completion_prompt_manager_prompt_name {
 
 /* ================= 1.3.53：世界书条目表头 ================= */
 /* 单排：小标题垂直居中到列中线（master 2026-10-23：位置对，但要上下居中） */
-#world_popup_entries_list > #WIEntryHeaderTitlesPC {
+html.wbm-header-align #world_popup_entries_list > #WIEntryHeaderTitlesPC {
     align-items: center;
 }
 /* 表头条内垂直居中：这条 !important 是刻意的——宿主模板给 <small> 带 inline 样式，
    而且 alignEntryHeaders() 也会写 inline top，两者都要被这条压住，统一由样式表说话。 */
-#world_popup_entries_list > #WIEntryHeaderTitlesPC > small {
+html.wbm-header-align #world_popup_entries_list > #WIEntryHeaderTitlesPC > small {
     top: 50% !important;
     transform: translateY(-50%) !important;
 }
